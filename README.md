@@ -121,3 +121,4 @@ CI & CD
 - [ ]  Don’t keep port 22 open on any AWS service groups on a permanent basis. Instead consider allowing only authorized IPs to SSH on the box.
 - [ ]  Create immutable hosts instead of long-lived servers that you patch and upgrade. (See Immutable Infrastructure Can Be More Secure).
  - [ ] Use an Intrusion Detection System like SenseDeep or service to minimize APTs.
+- [ ] Run automated pre-launch domain compliance & security header checks ([SlateRule](https://slaterule.com) & [SlateRule Atlas](https://slaterule.com/atlas)) for HSTS, CSP, DMARC, PCI 6.4.3 SRI, and WCAG 2.1 AA.
